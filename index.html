@@ -1,4 +1,10 @@
 <!doctype html><html lang="tr"><head><meta charset="utf-8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Saha Haritasi">
+<meta name="theme-color" content="#e94560">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
 <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
 <title>REC Saha Haritası</title><style>
 body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f6f5f1;color:#1d2420;font:16px/1.5 system-ui,-apple-system,sans-serif}
@@ -24,4 +30,5 @@ document.getElementById('f').onsubmit=async e=>{e.preventDefault();m.style.color
  try{await ac(pw);try{sessionStorage.setItem('rec:pw',pw);if(hat)localStorage.setItem('rec:pw',pw)}catch(_){}}
  catch(_){m.style.color='#b3261e';m.textContent='Parola yanlış ya da tarayıcı çok eski.'}};
 try{const pw=localStorage.getItem('rec:pw')||sessionStorage.getItem('rec:pw');if(pw)ac(pw).then(()=>{try{sessionStorage.setItem('rec:pw',pw)}catch(_){}}).catch(()=>{localStorage.removeItem('rec:pw');sessionStorage.removeItem('rec:pw')})}catch(_){}
-</script></body></html>
+</script><script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(()=>{});}</script>
+</body></html>
