@@ -1,14 +1,29 @@
 {
-  "name": "REC Saha Haritası — Adana",
-  "short_name": "Saha Haritası",
-  "description": "Adana gayrimenkul ofis saha haritası",
-  "start_url": "./",
+  "name": "REC Saha Haritası",
+  "short_name": "REC Saha",
+  "description": "3187 ofis, 18205 kisi, 8536 telefonlu",
+  "start_url": "/saha-fc7eec/",
+  "scope": "/saha-fc7eec/",
   "display": "standalone",
-  "background_color": "#1a1a2e",
-  "theme_color": "#e94560",
   "orientation": "any",
+  "background_color": "#121513",
+  "theme_color": "#1f6b4a",
+  "categories": [
+    "business",
+    "productivity"
+  ],
   "icons": [
-    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }
