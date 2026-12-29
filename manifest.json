@@ -1,7 +1,7 @@
 {
   "name": "REC Saha Haritası",
   "short_name": "REC Saha",
-  "description": "3187 ofis, 18205 kisi, 8536 telefonlu",
+  "description": "3117 ofis, 18205 kisi, 8536 telefonlu",
   "start_url": "/saha-fc7eec/",
   "scope": "/saha-fc7eec/",
   "display": "standalone",
